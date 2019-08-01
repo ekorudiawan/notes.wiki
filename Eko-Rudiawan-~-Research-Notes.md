@@ -9,7 +9,9 @@ This page is generated to remember what was done in the past of my research and 
 # Computer Vision
 * Install OpenCV from source
 * Install OpenCV in Docker Environment
+* Image Classification with Feature Extractor and Classical Machine Learning Pipeline
 
 # Deep-Learning
 
-# Reinforecement Learning
+# Reinforcement Learning
+* Install Reinforcement Toolkit
