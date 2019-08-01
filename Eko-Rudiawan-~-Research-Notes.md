@@ -12,4 +12,4 @@ This page is generated to remember what was done in the past of my research and 
 
 # Deep-Learning
 
-#Reinforecement Learning
+# Reinforecement Learning
