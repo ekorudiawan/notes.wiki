@@ -4,7 +4,7 @@ This page is generated to remember what was done in the past of my research and 
 
 # Robotics
 * Install ROS, OpenCV, and Deep Learning Toolkit
-* [Motion Planning with ROS and MoveIt](https://github.com/ekorudiawan/notes/wiki/Motion-Planning-dengan-ROS-dan-MoveIt)
+* [Motion Planning dengan ROS dan MoveIt](https://github.com/ekorudiawan/notes/wiki/Motion-Planning-dengan-ROS-dan-MoveIt)
 
 # Computer Vision
 * Install OpenCV from source
