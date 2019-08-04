@@ -1,5 +1,3 @@
-# Motion Planning dengan ROS dan MoveIt
-
 Tulisan ini merupakan tutorial setup dan konfigurasi MoveIt pada robot manipulator. Untuk study case digunakan robot OpenMANIPULATOR-X dari Robotis. Tahapan konfigurasi pada tutorial ini dapat digunakan untuk konfigurasi robot manipulator jenis apapun, dengan sedikit penyesuaian.
 
 Secara umum tahapan setup dan konfigurasi pada MoveIt dibagi menjadi berikut ini:
