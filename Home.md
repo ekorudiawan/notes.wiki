@@ -1,6 +1,6 @@
 Welcome to my research notes, 
 
-This page is generated to remember what was done in the past of my research and for remembering problem and solution in my research. 
+This page is generated to remember what was done in the past of my research and for remembering problem and solution in my research. Some notes will be available in Indonesian and will be converted to English as soon as possible.
 
 # Robotics
 * Install ROS, OpenCV, and Deep Learning Toolkit
