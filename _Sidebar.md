@@ -1,5 +1,6 @@
 **Table of Contents:**
-**Home**[Home](https://github.com/ekorudiawan/notes/wiki)
+
+[**Home**](https://github.com/ekorudiawan/notes/wiki)
 
 **Robotics**
 * ROS Installation
