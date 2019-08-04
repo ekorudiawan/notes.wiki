@@ -1,6 +1,6 @@
 Welcome to my research notes, 
 
-This page is generated to remember what was done in the past of my research and for remembering all of f**king stuff when installing and configuring the development environment. In order to organize this research notes, I divided into a sub-research field.
+This page is generated to remember what was done in the past of my research and for remembering problem and solution in my research. 
 
 # Robotics
 * Install ROS, OpenCV, and Deep Learning Toolkit
