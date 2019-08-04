@@ -1,4 +1,4 @@
-**Daftar Isi:**
+**Table of Contents:**
 
 **Robotics**
 * ROS Installation
@@ -8,7 +8,12 @@
 * Robotics Control
 
 **Computer Vision**
+Install OpenCV from Source
+* Install OpenCV with Docker
+* Correlation VS Convolution
+* Basic Image Classification
 
 **Deep Learning**
+* Neural Networks from Scratch
 
 **Reinforcement Learning**
