@@ -1,8 +1,6 @@
 Inverse Kinematic Solver Menggunakan Jacobian Pseudo Inverse
 ===
 
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2
-
 Tulisan ini membahas cara mencari solusi inverse kinematics pada serial manipulator menggunakan metoda Jacobian Pseudo Inverse. Sebagai contoh kasus, pada tulisan ini akan digunakan robot OpenMANIPULATOR-X dengan derajat kebebasan 4-DOF disertai satu buah gripper pada end effector robot. Ilustrasi robot OpenMANIPULATOR-X dapat dilihat pada gambar di bawah ini.
 
 ![](https://i.imgur.com/FZQruj9.jpg)
