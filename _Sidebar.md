@@ -8,7 +8,7 @@
 * Robotics Control
 
 **Computer Vision**
-Install OpenCV from Source
+* Install OpenCV from Source
 * Install OpenCV with Docker
 * Correlation VS Convolution
 * Basic Image Classification
